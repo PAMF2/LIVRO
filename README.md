@@ -2,6 +2,10 @@
 
 Código de apoio de **A empresa de uma pessoa**. Este projeto reúne exemplos executáveis de arquitetura AI-native para uma operação de serviços. Os casos empresariais citados nas [fontes](fontes.md) são relatos públicos. Os scripts usam dados fictícios e implementações próprias para ensinar os mecanismos. O PDF do livro circula separadamente.
 
+## Capítulos da edição de leitura
+
+[Conceitos, implementação e exercícios dos nove capítulos](capitulos/README.md).
+
 ## Começar com Python 3.11+
 
 Não há dependências externas para os testes e laboratórios offline.
