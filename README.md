@@ -45,3 +45,23 @@ A segunda opção faz uma chamada pela rede e pode gerar cobrança. O input de e
 | fontes.md | Estudos de caso e documentação primária |
 
 A aprovação do SQLite registra uma versão local. Uma integração de produção ainda precisa de autenticação, autorização por operação, políticas de retenção, testes próprios e um processo de recuperação. A validação de um trecho literal ajuda a revisão; ela não prova sozinha que a interpretação do modelo está correta.
+
+## Edição de 400 páginas: IA local e operação inteira
+
+```sh
+python local_operacao.py estudio
+python local_operacao.py saas
+python local_operacao.py creator
+python jornada.py estudio
+python jornada.py saas --ate 3
+python jornada.py creator
+python -m unittest discover -s tests -v
+```
+
+O primeiro arquivo demonstra recuperação lexical em SQLite FTS5 com filtros de conta, produto e estado aprovado. O segundo demonstra as passagens da aquisição ao pós-venda e rejeita etapas fora de ordem, fonte errada e IDs conflitantes. As duas demonstrações são offline e usam dados fictícios.
+
+```sh
+python local_operacao.py benchmark --model NOME_DO_MODELO --repetir 3
+```
+
+O benchmark requer o Ollama rodando e um modelo local instalado. Ele mede três casos de extração de quantidade, acerto e latência. Execute em lotes representativos antes de escolher um modelo para operação. A agregação é testada offline com respostas simuladas.

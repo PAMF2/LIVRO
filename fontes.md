@@ -21,3 +21,13 @@
 - **T11** [Hugging Face — TRL e GRPO](https://huggingface.co/docs/trl/grpo_trainer)
 - **T12** [OpenAI Agents SDK — quickstart](https://openai.github.io/openai-agents-python/quickstart/)
 - **E01** [Dan Koe — one-person business e distribuição](https://letters.thedankoe.com/p/how-to-start-a-one-person-business)
+
+## IA local
+
+- [Ollama — FAQ local](https://docs.ollama.com/faq)
+- [Ollama — embeddings](https://docs.ollama.com/capabilities/embeddings)
+- [SQLite FTS5](https://sqlite.org/fts5.html)
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- [vLLM — servidor compatível](https://docs.vllm.ai/en/stable/serving/openai_compatible_server/)
+- [whisper.cpp](https://github.com/ggml-org/whisper.cpp)
+- [Poppler](https://poppler.freedesktop.org/)
