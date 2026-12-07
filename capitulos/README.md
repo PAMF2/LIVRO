@@ -11,3 +11,17 @@ Rode os comandos a partir da raiz do repositório, com Python 3.11 ou superior. 
 | [07 · Avalie o pipeline, depois compare modelos](07/README.md) | Gabarito, regressão, erro crítico e custo líquido. | `python -m capitulos.labs 07` |
 | [08 · Melhoria recorrente e RLVR](08/README.md) | Verificador, comparação de instruções e treinamento da política. | `python -m capitulos.labs 08` |
 | [09 · Coloque a operação em uso e mantenha a saída manual](09/README.md) | Liberação por avaliação, aprovação humana, retorno à última versão e observabilidade. | `python -m capitulos.labs 09` |
+
+## Bancada da edição integral
+
+A bancada executa mudanças controladas de identidade, fonte, quantidade, valor, versão e estado. Cada estudo tem um projeto fictício. A referência confere quantidade e soma; a candidata confere também a autoridade, a origem e a continuidade. Ambas devolvem somente uma decisão de revisão.
+
+```sh
+python -m capitulos.simulador --estudo 12
+python -m capitulos.simulador --estudo 12 --caso desconto
+python -m unittest discover -s tests -v
+```
+
+O campo esperado vem da lista de casos e é comparado aos bloqueios executados pela candidata em 630 cenários. Os dados são inventados. Os relatórios mostram diferenças de regras, sem medir qualidade de um modelo nem resultados de empresas reais. O PDF usa uma seleção desses ensaios dentro dos capítulos.
+
+[Mapa dos 45 estudos](estudos.md) com vínculo a cada capítulo.
